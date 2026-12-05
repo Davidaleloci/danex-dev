@@ -19,11 +19,11 @@ $color-violet: #818cf8;         // Indigo 400
 $color-amber: #f59e0b;          // Amber 500 (Warnings / POST requests)
 $color-rose: #f43f5e;           // Rose 500 (Errors / Indicators)
 
-// Neutral Text Hierarchy
+// Neutral Text Hierarchy (WCAG AA Accessible Contrast)
 $text-main: #f8fafc;            // Slate 50 (Headings & high contrast text)
-$text-body: #cbd5e1;            // Slate 300 (Readable body copy)
-$text-muted: #94a3b8;           // Slate 400 (Secondary info)
-$text-subtle: #64748b;          // Slate 500 (Tertiary labels & borders)
+$text-body: #e2e8f0;            // Slate 200 (Readable body copy)
+$text-muted: #cbd5e1;           // Slate 300 (Secondary info & descriptions)
+$text-subtle: #94a3b8;          // Slate 400 (Tertiary labels & metadata - >=4.5:1)
 
 // Borders & Dividers
 $border-color: #1e293b;         // Slate 800
