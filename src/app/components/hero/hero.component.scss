@@ -1,16 +1,16 @@
 @import '../../../styles/variables';
 
 .hero {
-  min-height: calc(84vh - 72px);
+  min-height: calc(100vh - 75px);
   display: flex;
   align-items: center;
-  padding: 5rem 0 6rem 0;
+  padding: 3rem 0 4.5rem 0;
   position: relative;
 
   &__container {
     display: grid;
-    grid-template-columns: 1.3fr 0.7fr;
-    gap: 4.5rem;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 4rem;
     align-items: center;
     width: 100%;
   }
@@ -30,7 +30,7 @@
     font-weight: 500;
     color: $text-subtle; // #94a3b8: alto contraste accesible sobre #07090e
     letter-spacing: 0.02em;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.35rem;
   }
 
   &__status-dot {
@@ -43,25 +43,26 @@
   }
 
   &__title {
-    font-size: clamp(2.15rem, 4vw, 3.25rem);
+    font-size: clamp(2rem, 3.2vw, 2.75rem);
     font-weight: 800;
-    line-height: 1.16;
+    line-height: 1.18;
     color: $text-main;
     letter-spacing: -0.03em;
-    margin-bottom: 1.5rem;
-    max-width: 680px;
+    margin-bottom: 1.35rem;
+    max-width: 660px;
 
     &-accent {
       color: $color-primary-light;
+      white-space: nowrap;
     }
   }
 
   &__description {
-    font-size: 1.1rem;
+    font-size: 1.06rem;
     color: $text-muted; // #cbd5e1: lectura nítida y cómoda
     line-height: 1.7;
-    margin-bottom: 2.5rem;
-    max-width: 580px;
+    margin-bottom: 2.25rem;
+    max-width: 560px;
   }
 
   &__actions {
@@ -108,7 +109,7 @@
     }
   }
 
-  /* Retrato integrado: encuadre cerrado + blanco y negro frío de alto contraste */
+  /* Retrato editorial: zoom cerrado de pecho hacia arriba, negros profundos y alto contraste */
   &__visual {
     display: flex;
     justify-content: flex-end;
@@ -118,23 +119,23 @@
   &__portrait {
     position: relative;
     width: 100%;
-    max-width: 340px;
+    max-width: 330px;
     aspect-ratio: 4 / 5;
     border-radius: 14px;
     overflow: hidden;
-    background-color: $bg-elevated;
-    border: 1px solid $border-light;
+    background-color: $bg-main;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     box-shadow: $shadow-lg;
     margin: 0;
 
-    // Tinte frío sutil y viñeta suave para integrar la iluminación con el fondo oscuro
+    // Fundido suave en la base para que el saco oscuro se integre con #07090e
     &::after {
       content: '';
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(circle at 50% 35%, transparent 45%, rgba($bg-main, 0.55) 100%),
-        linear-gradient(180deg, rgba($color-primary, 0.06) 0%, rgba($bg-main, 0.25) 100%);
+        linear-gradient(to top, $bg-main 0%, rgba($bg-main, 0.45) 14%, transparent 32%),
+        radial-gradient(circle at 50% 35%, transparent 55%, rgba($bg-main, 0.45) 100%);
       pointer-events: none;
     }
   }
@@ -143,16 +144,16 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 12%;
-    transform: scale(1.16);
-    transform-origin: 50% 16%;
-    filter: grayscale(100%) contrast(1.15) brightness(0.92);
+    object-position: 50% 8%;
+    transform: scale(1.36);
+    transform-origin: 50% 10%;
+    filter: grayscale(100%) contrast(1.36) brightness(1.02);
     transition: transform $transition-smooth, filter $transition-smooth;
     display: block;
 
     .hero__portrait:hover & {
-      transform: scale(1.19);
-      filter: grayscale(100%) contrast(1.2) brightness(0.96);
+      transform: scale(1.4);
+      filter: grayscale(100%) contrast(1.42) brightness(1.05);
     }
   }
 }
@@ -182,7 +183,7 @@
     }
 
     &__portrait {
-      max-width: 280px;
+      max-width: 275px;
     }
   }
 }
@@ -192,7 +193,11 @@
     padding: 2.5rem 0 3.5rem 0;
 
     &__title {
-      font-size: 1.95rem;
+      font-size: 1.85rem;
+
+      &-accent {
+        white-space: normal;
+      }
     }
 
     &__actions {

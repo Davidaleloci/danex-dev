@@ -3,16 +3,18 @@
 /* 1. Botón Flotante */
 .terminal-btn {
   position: fixed;
-  bottom: 28px;
-  right: 28px;
-  width: 52px;
-  height: 52px;
-  border-radius: 12px;
-  background-color: $bg-elevated;
-  border: 1px solid rgba($color-primary, 0.4);
-  color: $color-primary;
+  bottom: 24px;
+  right: 24px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: rgba($bg-elevated, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid $border-light;
+  color: $text-subtle;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  box-shadow: $shadow-md;
   z-index: 2000;
   display: flex;
   align-items: center;
@@ -20,27 +22,21 @@
   transition: all $transition-fast;
 
   &:hover {
-    background-color: $color-primary;
-    color: $bg-main;
-    border-color: $color-primary;
-    box-shadow: $shadow-glow-primary;
+    background-color: $bg-surface-hover;
+    color: $color-primary-light;
+    border-color: rgba($color-primary, 0.5);
     transform: translateY(-2px);
   }
 
   &--active {
     background-color: $bg-surface;
-    color: $text-muted;
-    border-color: $border-light;
-
-    &:hover {
-      background-color: $bg-surface-hover;
-      color: $text-main;
-    }
+    color: $text-main;
+    border-color: $color-primary;
   }
 
   &__icon {
-    width: 22px;
-    height: 22px;
+    width: 18px;
+    height: 18px;
   }
 
   &__tooltip {
